@@ -78,7 +78,7 @@ This plugin use the following variables:
 * <playername> – Name of the player
 * <displayname> – Nick of ehe player
 * <world> – World in which the player is
-* <ucode%> – Replace % with the unicode code ([http://unicode-table.com/en/](https://web.archive.org/web/20240313173409/http://unicode-table.com/en/))
+* <ucode%> – Replace % with the unicode code ([http://unicode-table.com/en/](http://unicode-table.com/en/))
 * <1> – ✖
 * <2> – ♥
 * <3> – ★
@@ -116,7 +116,7 @@ This plugin use the following variables:
 * <o> – ó
 * <u> – ú
 
-For more Placeholders use [PlaceholderAPI](https://web.archive.org/web/20240313173409/https://www.spigotmc.org/resources/placeholderapi.6245/)
+For more Placeholders use [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
 PlaceholderAPI placeholders
 
 ## **COMMANDS**
